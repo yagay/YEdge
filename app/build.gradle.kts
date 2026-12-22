@@ -117,3 +117,6 @@ dependencies {
     androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
 }
+
+// Shared independent-app runtime (locked YCommon source, existing app identity retained).
+apply(from = rootProject.file("gradle/ycommon-runtime.gradle"))

@@ -10,6 +10,6 @@ object Configs {
     const val versionCode = 211
     const val versionName = "2.1.1"
 
-    val javaVersion = JavaVersion.VERSION_11
-    const val jvmTarget = "11"
+    val javaVersion = JavaVersion.VERSION_17
+    const val jvmTarget = "17"
 }

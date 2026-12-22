@@ -11,6 +11,10 @@ import com.fan.edgex.config.syncRuntimeEnableFlagsFromConfiguredActions
 import com.fan.edgex.ui.compose.EdgeXApp
 
 class MainActivity : AppCompatActivity() {
+    override fun attachBaseContext(base: android.content.Context) {
+        super.attachBaseContext(com.yagay.common.sdk.plugin.YPluginRuntime.wrap(base))
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         WindowInsetsControllerCompat(window, window.decorView).apply {
